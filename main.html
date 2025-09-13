@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dental Clinic</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- AOS Animation -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Cairo', sans-serif; background: #f9fdfd; color: #333; scroll-behavior: smooth; }
+    /* Navbar */
+    .navbar { background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+    .navbar-brand { font-size: 1.6rem; font-weight: bold; color: #1e90ff !important; }
+    .nav-link { font-size: 1.1rem; margin: 0 8px; transition: 0.3s; }
+    .nav-link:hover { color: #20c997 !important; }
+
+    /* Hero */
+    .hero {
+      background: url("https://i.pinimg.com/originals/57/ee/0d/57ee0d8ac368ebacbf3ae6aa18be92bd.jpg") no-repeat center/cover;
+      height: 80vh; display: flex; align-items: center; justify-content: center;
+      color: white; text-align: center; position: relative;
+    }
+    .hero::after {
+      content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.4);
+    }
+    .hero-content { position: relative; z-index: 1; }
+    .cta-btn { background: linear-gradient(45deg,#1e90ff,#20c997); color:#fff; padding:12px 30px; border-radius:30px; text-decoration:none; font-weight:bold; transition:0.3s; }
+    .cta-btn:hover { opacity:0.9; }
+
+    /* Sections */
+    section { padding: 80px 0; }
+    h2 { font-weight: bold; color:#1e90ff; margin-bottom:40px; }
+
+    /* Cards */
+    .card:hover { transform: translateY(-10px); transition: 0.3s; cursor:pointer; box-shadow:0 6px 20px rgba(0,0,0,0.1); }
+
+    /* Footer */
+    footer { background:#1e90ff; color:#fff; padding:30px 0; }
+    footer a { color:#fff; margin:0 10px; font-size:1.2rem; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Dental Clinic</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+        <li class="nav-item"><a class="nav-link" href="#why">لماذا تختارنا</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">الخدمات</a></li>
+        <li class="nav-item"><a class="nav-link" href="#doctors">الأطباء</a></li>
+        <li class="nav-item"><a class="nav-link" href="#patients">المرضى</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">تواصل معنا</a></li>
+         <li class="nav-item"><a class="nav-link" href="#offers">العروض</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="hero-content" data-aos="fade-up">
+    <h1 class="display-4">ابتسامة مشرقة تبدأ من هنا</h1>
+    <p class="lead">أفضل رعاية لأسنانك مع أحدث التكنولوجيا</p>
+    <a href="#!" class="cta-btn mt-3" data-bs-toggle="modal" data-bs-target="#bookingForm">احجز الآن</a>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section id="why" class="text-center">
+  <div class="container">
+    <h2>لماذا تختارنا</h2>
+    <div class="row">
+      <div class="col-md-3" data-aos="zoom-in"><i class="fa-solid fa-user-doctor fa-3x text-primary mb-3"></i><h5>أطباء متخصصين</h5></div>
+      <div class="col-md-3" data-aos="zoom-in"><i class="fa-solid fa-tooth fa-3x text-primary mb-3"></i><h5>أحدث الأجهزة</h5></div>
+      <div class="col-md-3" data-aos="zoom-in"><i class="fa-solid fa-heart fa-3x text-primary mb-3"></i><h5>رعاية شخصية</h5></div>
+      <div class="col-md-3" data-aos="zoom-in"><i class="fa-solid fa-dollar-sign fa-3x text-primary mb-3"></i><h5>أسعار مناسبة</h5></div>
+    </div>
+  </div>
+</section>
+
+<!-- Best Services -->
+<section id="services" class="bg-light text-center">
+  <div class="container">
+    <h2>أفضل الخدمات</h2>
+    <div class="row">
+      <div class="col-md-3" data-aos="fade-up">
+        <div class="card p-3">
+          <i class="fa-solid fa-syringe fa-2x text-primary mb-2"></i>
+          <h5>حشو الأسنان</h5>
+          <button class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#service1">تفاصيل</button>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="fade-up">
+        <div class="card p-3">
+          <i class="fa-solid fa-tooth fa-2x text-primary mb-2"></i>
+          <h5>تنظيف الأسنان</h5>
+          <button class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#service2">تفاصيل</button>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="fade-up">
+        <div class="card p-3">
+          <i class="fa-solid fa-tooth fa-2x text-primary mb-2"></i>
+          <h5>تقويم الأسنان</h5>
+          <button class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#service3">تفاصيل</button>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="fade-up">
+        <div class="card p-3">
+          <i class="fa-solid fa-smile fa-2x text-primary mb-2"></i>
+          <h5>تجميل الأسنان</h5>
+          <button class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#service4">تفاصيل</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Doctors -->
+<section id="doctors" class="text-center">
+  <div class="container">
+    <h2>الأطباء</h2>
+    <div class="row">
+      <div class="col-md-4" data-aos="flip-left">
+        <div class="card p-3">
+          <i class="fa-solid fa-stethoscope fa-3x text-primary mb-3"></i>
+          <h5>د. أحمد علي</h5>
+          <p>أخصائي تقويم الأسنان<br>10 سنوات خبرة<br>ماجستير جامعة القاهرة</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="flip-left">
+        <div class="card p-3">
+          <i class="fa-solid fa-stethoscope fa-3x text-primary mb-3"></i>
+          <h5>د. سارة محمد</h5>
+          <p>أخصائية تجميل الأسنان<br>8 سنوات خبرة<br>زمالة الأكاديمية الأمريكية</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="flip-left">
+        <div class="card p-3">
+          <i class="fa-solid fa-stethoscope fa-3x text-primary mb-3"></i>
+          <h5>د. خالد حسين</h5>
+          <p>أخصائي جراحة الفم<br>12 سنة خبرة<br>دكتوراه جامعة عين شمس</p>
+        </div>
+      </div>
+      <div class="col-md-4 mt-3" data-aos="flip-left">
+        <div class="card p-3">
+          <i class="fa-solid fa-stethoscope fa-3x text-primary mb-3"></i>
+          <h5>د. منى عبد الله</h5>
+          <p>أخصائية علاج اللثة<br>7 سنوات خبرة<br>ماجستير جامعة الإسكندرية</p>
+        </div>
+      </div>
+      <div class="col-md-4 mt-3" data-aos="flip-left">
+        <div class="card p-3">
+          <i class="fa-solid fa-stethoscope fa-3x text-primary mb-3"></i>
+          <h5>د. ياسر فؤاد</h5>
+          <p>أخصائي علاج جذور<br>15 سنة خبرة<br>عضو الجمعية الأوروبية لطب الأسنان</p>
+        </div>
+      </div>
+      <div class="col-md-4 mt-3" data-aos="flip-left">
+        <div class="card p-3">
+          <i class="fa-solid fa-stethoscope fa-3x text-primary mb-3"></i>
+          <h5>د. هالة مصطفى</h5>
+          <p>أخصائية طب الأطفال<br>6 سنوات خبرة<br>شهادة من جامعة برلين</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Patients -->
+<section id="patients" class="bg-light text-center">
+  <div class="container">
+    <h2>المرضى</h2>
+    <div class="row">
+      <!-- مريض 1 -->
+      <div class="col-md-4 mb-4" data-aos="zoom-in">
+        <div class="card p-3">
+          <img src="images/Downloads/image4.jpeg" class="card-img-top rounded-circle mx-auto" alt="مريض 1" style="width:120px; height:120px; object-fit:cover;">
+          <div class="card-body">
+            <h5 class="card-title"></h5>
+            <p class="card-text">"تجربة ممتازة! الأطباء محترفين جدًا."</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- مريض 2 -->
+      <div class="col-md-4 mb-4" data-aos="zoom-in">
+        <div class="card p-3">
+          <img src=" images/Downloads/image 2.jpeg" class="card-img-top rounded-circle mx-auto" alt="مريض 2" style="width:120px; height:120px; object-fit:cover;">
+          <div class="card-body">
+            <h5 class="card-title"></h5>
+            <p class="card-text">"العيادة نظيفة جدًا والمعاملة رائعة."</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- مريض 3 -->
+      <div class="col-md-4 mb-4" data-aos="zoom-in">
+        <div class="card p-3">
+          <img src="images/Downloads/image3.webp " class="card-img-top rounded-circle mx-auto" alt="مريض 3" style="width:120px; height:120px; object-fit:cover;">
+          <div class="card-body">
+            <h5 class="card-title"></h5>
+            <p class="card-text">"أحسن قرار عملته أني عالجت أسناني هنا."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Blogs -->
+<section id="blogs" class="text-center">
+  <div class="container">
+    <h2>المدونة</h2>
+    <div class="row">
+      <!-- Blog 1 -->
+      <div class="col-md-4 mb-4" data-aos="fade-up">
+        <div class="card h-100 p-3">
+          <img src="https://i.pinimg.com/originals/21/51/2c/21512cc80e536c2c788e59268ddee090.jpg" 
+               class="card-img-top rounded mb-3" 
+               alt="blog1" 
+               style="height:200px; object-fit:cover;">
+          <div class="card-body">
+            <h5 class="card-title">طرق العناية اليومية بالأسنان</h5>
+            <p class="card-text">تعرف على أفضل النصائح للحفاظ على صحة الفم والأسنان باستخدام روتين بسيط يومي.</p>
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#blog1">اقرأ المزيد</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog 2 -->
+      <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card h-100 p-3">
+          <img src="https://i.pinimg.com/originals/a7/26/f3/a726f36b1203cbd70484a1830ecb4f05.jpg" 
+               class="card-img-top rounded mb-3" 
+               alt="blog2" 
+               style="height:200px; object-fit:cover;">
+          <div class="card-body">
+            <h5 class="card-title">فوائد تنظيف الأسنان الدوري</h5>
+            <p class="card-text">التنظيف المنتظم يحمي من التسوس ويمنحك ابتسامة مشرقة وصحية على الدوام.</p>
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#blog2">اقرأ المزيد</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog 3 -->
+      <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="400">
+        <div class="card h-100 p-3">
+          <img src="https://i.pinimg.com/originals/c5/31/f2/c531f2de43aeb5943182d5f60e2ac19a.jpg" 
+               class="card-img-top rounded mb-3" 
+               alt="blog3" 
+               style="height:200px; object-fit:cover;">
+          <div class="card-body">
+            <h5 class="card-title">التقنيات الحديثة في تجميل الأسنان</h5>
+            <p class="card-text">اكتشف أحدث الأساليب التجميلية التي تمنحك ابتسامة طبيعية وجذابة.</p>
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#blog3">اقرأ المزيد</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Offers / Plans -->
+<section id="offers" class="bg-light text-center">
+  <div class="container">
+    <h2>العروض والباقات</h2>
+    <div class="row">
+      <!-- Plan 1 -->
+      <div class="col-md-4 mb-4" data-aos="fade-up">
+        <div class="card p-4 shadow-sm h-100">
+          <h5 class="mb-3">باقة تنظيف الأسنان</h5>
+          <p class="text-muted">تنظيف شامل + كشف مجاني</p>
+          <h3 class="text-primary">600 جنيه</h3>
+          <a href="#bookingForm" data-bs-toggle="modal" class="btn btn-primary mt-3">احجز الآن</a>
+        </div>
+      </div>
+      <!-- Plan 2 -->
+      <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card p-4 shadow-sm h-100">
+          <h5 class="mb-3">باقة تبييض الأسنان</h5>
+          <p class="text-muted">تبييض بالليزر + متابعة مجانية</p>
+          <h3 class="text-primary">1200 جنيه</h3>
+          <a href="#bookingForm" data-bs-toggle="modal" class="btn btn-primary mt-3">احجز الآن</a>
+        </div>
+      </div>
+      <!-- Plan 3 -->
+      <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="400">
+        <div class="card p-4 shadow-sm h-100">
+          <h5 class="mb-3">باقة تقويم الأسنان</h5>
+          <p class="text-muted">كشف شامل + خطة علاج</p>
+          <h3 class="text-primary">ابتداءً من 5000 جنيه</h3>
+          <a href="#bookingForm" data-bs-toggle="modal" class="btn btn-primary mt-3">احجز الآن</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <h2 class="text-center">تواصل معنا</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <form id="contactForm">
+          <input type="text" class="form-control mb-3" placeholder="الاسم" required>
+          <input type="email" class="form-control mb-3" placeholder="البريد الإلكتروني" required>
+          <textarea class="form-control mb-3" placeholder="الرسالة" rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary">إرسال</button>
+        </form>
+      </div>
+      <div class="col-md-6">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110573.58929063597!2d31.1884231!3d30.0595581!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145840c1c063f7c7%3A0x50dbf5a8f5a8f5a8!2z2KfZhNiv2YrYqSDYp9mE2YXYqtmI2KfYsdmK2Kk!5e0!3m2!1sar!2seg!4v1700000000!5m2!1sar!2seg" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <p>© 2025 Dental Clinic | جميع الحقوق محفوظة</p>
+  <div>
+    <!-- رابط فيسبوك -->
+    <a href="https://www.facebook.com/YourClinicPage" target="_blank" class="mx-2">
+      <i class="fab fa-facebook fa-2x"></i>
+    </a>
+
+    <!-- رابط واتساب -->
+    <a href="https://wa.me/201234567890" target="_blank" class="mx-2">
+      <i class="fab fa-whatsapp fa-2x"></i>
+    </a>
+
+    <!-- رابط انستجرام -->
+    <a href="https://www.instagram.com/YourClinicPage" target="_blank" class="mx-2">
+      <i class="fab fa-instagram fa-2x"></i>
+    </a>
+  </div>
+</footer>
+
+
+<!-- Booking Modal -->
+<div class="modal fade" id="bookingForm" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5>حجز موعد</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form id="bookingFormData">
+          <input type="text" class="form-control mb-3" placeholder="الاسم" required>
+          <input type="email" class="form-control mb-3" placeholder="البريد الإلكتروني" required>
+          <input type="date" class="form-control mb-3" required>
+          <button type="submit" class="btn btn-success">تأكيد الحجز</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modals for Services -->
+<div class="modal fade" id="service1" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5>حشو الأسنان</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body">نقدم حشوات تجميلية باستخدام أحدث المواد لضمان مظهر طبيعي.</div></div></div></div>
+<div class="modal fade" id="service2" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5>تنظيف الأسنان</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body">تنظيف عميق للأسنان وإزالة الجير للحفاظ على صحة الفم.</div></div></div></div>
+<div class="modal fade" id="service3" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5>تقويم الأسنان</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body">حلول حديثة لتقويم الأسنان باستخدام أجهزة شفافة ومعدنية.</div></div></div></div>
+<div class="modal fade" id="service4" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5>تجميل الأسنان</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body">ابتسامة هوليود مع تركيبات خزفية عالية الجودة.</div></div></div></div>
+<!-- Blog 1 Modal -->
+<div class="modal fade" id="blog1" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5>طرق العناية اليومية بالأسنان</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-start">
+        <p>العناية اليومية بالأسنان تبدأ باستخدام فرشاة الأسنان مرتين يوميًا على الأقل، مع اختيار معجون أسنان يحتوي على الفلورايد. كما يُفضل استخدام الخيط الطبي لإزالة بقايا الطعام بين الأسنان، ومضمضة الفم بمحلول مطهر للحماية من البكتيريا. لا تنسَ زيارة طبيب الأسنان مرتين في السنة للفحص والتنظيف.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Blog 2 Modal -->
+<div class="modal fade" id="blog2" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5>فوائد تنظيف الأسنان الدوري</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-start">
+        <p>تنظيف الأسنان عند الطبيب بشكل دوري يساعد على إزالة الجير والبقع التي لا يمكن التخلص منها بالفرشاة فقط. كما يقلل من احتمالية تسوس الأسنان وأمراض اللثة. يُنصح بعمل تنظيف احترافي كل 6 أشهر لضمان صحة الفم والابتسامة المشرقة.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Blog 3 Modal -->
+<div class="modal fade" id="blog3" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5>التقنيات الحديثة في تجميل الأسنان</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-start">
+        <p>شهد مجال تجميل الأسنان تطورًا كبيرًا في السنوات الأخيرة، مثل استخدام العدسات اللاصقة (الفينير) الشفافة، والتقويم الشفاف غير المرئي، وزراعة الأسنان الرقمية. هذه التقنيات تمنح المريض نتائج طبيعية وابتسامة مثالية بأقل تدخل جراحي ممكن.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init();
+
+  // Contact form
+  document.getElementById("contactForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("✅ تم إرسال رسالتك بنجاح، سنتواصل معك قريبًا!");
+  });
+
+  // Booking form
+  document.getElementById("bookingFormData").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("📅 تم حجز الموعد بنجاح!");
+    var modal = bootstrap.Modal.getInstance(document.getElementById("bookingForm"));
+    modal.hide();
+  });
+</script>
+</body>
+</html>
